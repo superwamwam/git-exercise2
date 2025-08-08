@@ -1,0 +1,47 @@
+.student-info {
+  padding: 20px;
+  background: #cf7878;
+  border-radius: 8px;
+  margin: 20px;
+  /* 添加平滑过渡效果 */
+  transition: all 0.3s ease;
+  /* 容器悬停时鼠标变手型 */
+  cursor: pointer;
+}
+
+/* 学生信息区悬停效果 */
+.student-info:hover {
+  background: #c06060;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transform: translateY(-2px);
+}
+
+.info-card {
+  background: rgb(213, 167, 167);
+  padding: 15px;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  /* 卡片悬停效果 */
+  transition: transform 0.2s, background 0.3s;
+}
+
+/* 信息卡片悬停效果 */
+.info-card:hover {
+  background: rgb(200, 150, 150);
+  transform: scale(1.02);
+  /* 卡片内鼠标变文本选择样式 */
+  cursor: text;
+}
+
+.info-card p {
+  margin: 10px 0;
+  color: #0f0202;
+  /* 段落鼠标悬停效果 */
+  transition: color 0.3s;
+}
+
+/* 段落文字悬停效果 */
+.info-card p:hover {
+  color: #2a0a0a;
+  text-decoration: underline;
+}
